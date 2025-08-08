@@ -1,0 +1,73 @@
+:root {
+  --gatinho-claro: #fafafa;
+  --gatinho-pessego: #dfb9a9;
+  --gatinho-marrom: #6f4e37;
+  --gatinho-creme: #fefaf7;
+  --gatinho-sombra: rgba(0, 0, 0, 0.05);
+}
+
+/* Corpo */
+body {
+  background-color: var(--gatinho-claro) !important;
+  color: var(--gatinho-marrom) !important;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  line-height: 1.6 !important;
+  font-size: 1rem !important;
+  -webkit-font-smoothing: antialiased !important;
+  text-rendering: optimizeLegibility !important;
+}
+
+/* Layout base */
+.page {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Títulos */
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+
+h1, h2, h3, h4, h5 {
+  color: #ecc85c !important;
+  margin: 0 0 0.6em;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}
+
+h1 { font-size: 2.5rem !important; }
+h2 { font-size: 2rem !important; }
+h3 { font-size: 1.6rem !important; }
+h4 { font-size: 1.3rem !important; }
+h5 { font-size: 1.1rem !important; }
+
+/* Parágrafos e listas */
+p, li {
+  font-size: 1.05rem !important;
+  margin: 0 0 1.2rem !important;
+}
+
+
+
+/* Containers comuns */
+.nav-container,
+.rw-box {
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  color: var(--gatinho-marrom) !important;
+}
+
+/* Botão padrão */
+.cmp-button {
+  background: var(--gatinho-pessego) !important;
+  color: var(--gatinho-creme) !important;
+  padding: 0.6rem 1.2rem !important;
+  border-radius: 6px !important;
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+  transition: background 0.3s ease !important;
+  box-shadow: 0 2px 5px var(--gatinho-sombra) !important;
+}
+.cmp-button:hover {
+  background: var(--gatinho-marrom) !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+}

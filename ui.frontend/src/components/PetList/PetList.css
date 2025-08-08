@@ -1,0 +1,71 @@
+/* Estilo do container principal */
+.pet-card-container {
+  margin: 0 auto;
+  padding: 1em;
+  margin-top: 5em;
+  margin-bottom: 5em;
+}
+
+.pet-card-container .aem-container {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 32px !important;
+}
+
+/* Container do AEM e Grid */
+.pet-card-container .container.responsivegrid,
+.pet-card-container .cmp-container {
+  width: 100% !important;
+}
+
+/* Grid principal que contém os cards */
+.pet-card-container .aem-Grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 50px !important;
+  justify-content: center !important;
+}
+
+/* Colunas do grid que contêm os cards */
+.pet-card-container .aem-GridColumn.aem-GridColumn--default--12 {
+  width: auto !important;
+  float: none !important;
+  flex: 1 !important;
+  max-width: 300px !important;
+  margin: 0 !important;
+}
+
+/* Ajustes nos containers internos */
+.pet-card-container .aem-GridColumn > div {
+  margin: 0 !important;
+  padding: 0px 20px !important;
+}
+
+/* Remover espaços vazios */
+.pet-card-container .aem-GridColumn > div:empty {
+  display: none !important;
+}
+
+/* Garantir que o card ocupe todo o espaço disponível */
+.pet-card-container .pet-card {
+  height: 100%;
+  margin: 0 !important;
+}
+
+.cmp-title {
+  padding-left: 10%;
+  padding-top: 50px;
+}
+
+.pet-list-title {
+  margin-left: 10%;
+  margin-right: 10%;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}

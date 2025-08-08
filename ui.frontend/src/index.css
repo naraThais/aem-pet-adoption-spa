@@ -1,0 +1,50 @@
+
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #3b3b3b;
+}
+
+
+.pet-list-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;             
+}
+
+
+.pet-list-grid > * {
+  flex: 1 1 calc(33.333% - 32px);   
+  max-width: 350px;                 
+}
+
+/* tablet – 2 colunas */
+@media (max-width: 960px) {
+  .pet-list-grid > * {
+    flex: 1 1 calc(50% - 32px);
+  }
+}
+
+/* mobile – 1 coluna */
+@media (max-width: 640px) {
+  .pet-list-grid > * {
+    flex: 1 1 100%;
+  }
+}
+
+
+

@@ -1,0 +1,114 @@
+:root {
+  --gatinho-claro: #fafafa;
+  --gatinho-pessego: #dfb9a9;
+  --gatinho-marrom: #6f4e37;
+  --gatinho-azul: #225c62;
+  --gatinho-creme: #fefaf7;
+  --gatinho-sombra: rgba(0, 0, 0, 0.05);
+}
+
+.site-header {
+  background: var(--gatinho-azul);
+  color: var(--gatinho-creme);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 3px 6px var(--gatinho-sombra);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Knewave&display=swap");
+.brand a {
+font-family: "Knewave", system-ui;
+  font-size: 1.8rem;
+  color: var(--gatinho-creme);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Botão de menu (☰) */
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--gatinho-creme);
+  cursor: pointer;
+  position: absolute;
+  right: 1.5rem;
+  top: 1rem;
+}
+
+/* Navegação principal (desktop) */
+.primary-nav {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.primary-nav a {
+  color: var(--gatinho-creme);
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding-bottom: 2px;
+}
+
+.primary-nav a:hover,
+.primary-nav a.active {
+  color: #ecc85c;
+  border-bottom: 2px solid #ecc85c;
+}
+
+/* Responsivo para mobile */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--gatinho-creme);
+    padding: 1.2rem 1rem;
+    display: none;
+    gap: 1.2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: slideDown 0.3s ease forwards;
+  }
+
+  .primary-nav.open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    color: var(--gatinho-marrom);
+    font-weight: 500;
+  }
+
+  .primary-nav a:hover,
+  .primary-nav a.active {
+    color: #ecc85c !important;
+    border-bottom: 2px solid #ecc85c;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
